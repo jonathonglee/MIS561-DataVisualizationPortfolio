@@ -21,7 +21,7 @@ Advancing in Excel and Tableau - Pt.3, Which non-contactless cards should Bear D
 
 Advancing in Excel and Tableau - Pt.4, Which customer segment should Bear Down Bank target for its initial Wildcat Rewards Card pilot mailing based on eligibility rates?, Tableau Link: https://public.tableau.com/views/CardGrowthAnalysis-WildcatRewardsOffer_17928337394370/ExploratoryDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link , If I were to complete this project again, I would incorporate additional demographic and geographic factors to identify more targeted customer segments and improve the effectiveness of the pilot mailing.
 
-October 30, 2026 · Data Storytelling with Adobe Express
+**October 30, 2026 · Data Storytelling with Adobe Express**
 
 Work sample for Jordan Ellis, VP of Card Growth at Bear Down Bank: prioritize Gen Z for the Wildcat Rewards pilot mailing, targeting 128 eligible customers with a 26.4% qualification rate.
 
@@ -30,3 +30,15 @@ Work sample for Jordan Ellis, VP of Card Growth at Bear Down Bank: prioritize Ge
 Design choice: I used a horizontal bar chart to compare eligibility rates across generations, highlighting Gen Z because its 26.4% qualification rate is the highest and directly supports the pilot mailing recommendation. I also emphasized the 128 qualified Gen Z customers to make the potential mailing audience immediately clear. I removed unnecessary dashboard elements and exploratory controls to keep the infographic focused on the recommendation rather than the underlying analysis.
 
 Training completed: Oct 30, 2026
+
+**November 16, 2026 · Product Pitch with Generative AI in Adobe Express**
+
+Pitch to Jordan Ellis, VP of Card Growth at Bear Down Bank: approve a four-week pilot-planning engagement with Lee Analytics to prepare a targeted Wildcat Rewards mailing for 128 eligible Gen Z customers.
+
+[Pitch deck (PDF)](https://github.com/jonathonglee/MIS561-DataVisualizationPortfolio/blob/main/adobe/lee-product-pitch.pdf) · [Adobe Express](https://new.express.adobe.com/id/urn:aaid:sc:VA6C2:514a9772-a2c1-5195-8d3d-0a698782b9f2?accept=true&invite=true&promoid=Z2G1FQKR&mv=other)
+
+Toughest objection: "Why not mail every eligible customer now?" Slide 6 addresses this concern by recommending a focused pilot targeting Gen Z, which has the highest eligibility rate at 26.4%. Testing this segment first would allow Bear Down Bank to evaluate customer response before committing to a broader rollout.
+
+AI use: Slide 5's bar chart was generated with a transparent background using ChatGPT, Nov 14, 2026.
+
+Training Completed: November 12, 2026
