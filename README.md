@@ -42,3 +42,13 @@ Toughest objection: "Why not mail every eligible customer now?" Slide 6 addresse
 AI use: Slide 5's bar chart was generated with a transparent background using ChatGPT, Nov 14, 2026.
 
 Training Completed: November 12, 2026
+
+**November 23, 2026 · Brand Standard Application in Tableau**
+
+Rebranded an interactive IMDb movie dashboard using official brand standards, then developed an explanatory visualization for Dana Ruiz, VP of Advertising Sales, addressing the business question: Which movie genres generate the highest audience engagement per movie, and is that engagement growing over time?
+
+[Tableau workbook](https://public.tableau.com:9443/views/DataPlusMovies2000-2023_17954688423190/DataMoviesIMDBDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+One thing I'd change: I would incorporate a minimum movie-count threshold earlier in the analysis to ensure that genre comparisons are based on sufficiently representative samples.
+
+AI use: AI was not used in the completion of this analysis.
