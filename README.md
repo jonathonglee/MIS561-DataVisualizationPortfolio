@@ -6,7 +6,7 @@
 
 I am a Management Information Systems graduate student at the University of Arizona's Eller College of Management with an interest in data analytics, business intelligence, and data visualization. I use Tableau, Power BI, Excel, and Python to transform complex data into actionable insights that support informed business decisions. My approach emphasizes audience-centered design, analytical accuracy, and effective data storytelling.
 
-**Connect with me:** [Tableau Public](https://public.tableau.com/app/profile/jonathonlee/vizzes) | [LinkedIn](www.linkedin.com/in/jonathonglee)
+**Connect with me:** [Tableau Public](https://public.tableau.com/app/profile/jonathonlee/vizzes) | [LinkedIn](https://www.linkedin.com/in/jonathonglee/)
 
 **Technical Skills:** Tableau · Power BI · Excel · Python · SQL · Adobe Express · Generative AI
 
