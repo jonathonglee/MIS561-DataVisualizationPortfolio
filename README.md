@@ -73,7 +73,7 @@ Additional projects demonstrating data exploration, visual communication, dashbo
 | Card Portfolio Review | Evaluated non-contactless credit cards to support early replacement planning at Bear Down Bank. | [Tableau Dashboard](https://public.tableau.com/views/CardPortfolioReview-ContactlessReadiness_17924446705230/ExploratoryDash) |
 | IMDb Brand Standard Application | Applied brand standards to an interactive movie dashboard and developed an explanatory visualization to support advertising-related decisions. | [Tableau Dashboard](https://public.tableau.com/views/DataPlusMovies2000-2023_17954688423190/DataMoviesIMDBDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link) |
 | Data Storytelling with Adobe Express | Designed an executive infographic communicating the Wildcat Rewards pilot recommendation and its supporting eligibility metrics. | [Infographic](adobe/lee-data-storytelling.pdf) |
-| Product Pitch with Generative AI | Developed a professional pitch deck proposing a four-week pilot-planning engagement for Bear Down Bank. | [Pitch Deck](./adobe/) |
+| Product Pitch with Generative AI | Developed a professional pitch deck proposing a four-week pilot-planning engagement for Bear Down Bank. | [Pitch Deck](adobe/lee-product-pitch.pdf) |
 
 [Explore Adobe Express Work Samples](./adobe/)
 
